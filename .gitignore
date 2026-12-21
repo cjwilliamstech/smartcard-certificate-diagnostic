@@ -1,0 +1,6 @@
+*.html
+*.csv
+*.txt
+CertificateDiagnosticReports/
+SmartCardCertificateReports/
+*.log
