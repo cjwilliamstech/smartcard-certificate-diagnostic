@@ -58,4 +58,4 @@ A **read-only**, Windows PowerShell 5.1 tool to investigate duplicate, expired, 
 Review your employer's intellectual property, security, and open-source publication policies before publishing code derived from workplace work. No organization-specific names, CA details, endpoints, user identifiers, or certificate thumbprints are included in this repository.
 
 ## License
-No license has been selected. Add an appropriate open-source license after confirming you have rights to publish the code.
+Released under the [MIT License](LICENSE).
